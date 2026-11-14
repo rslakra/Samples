@@ -1,6 +1,9 @@
 [submodule "Gradle"]
 	path = Gradle
 	url = git@github.com:rslakra/Gradle.git
+[submodule "JavaEcosystem"]
+	path = JavaEcosystem
+	url = git@github.com:rslakra/JavaEcosystem.git
 [submodule "NodeJS"]
 	path = NodeJS
 	url = git@github.com:rslakra/NodeJS.git
