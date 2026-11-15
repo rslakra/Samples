@@ -1,6 +1,9 @@
 [submodule "Gradle"]
 	path = Gradle
 	url = git@github.com:rslakra/Gradle.git
+[submodule "Interview"]
+	path = Interview
+	url = git@github.com:rslakra/Interview.git
 [submodule "JavaEcosystem"]
 	path = JavaEcosystem
 	url = git@github.com:rslakra/JavaEcosystem.git
