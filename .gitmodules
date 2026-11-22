@@ -1,3 +1,6 @@
+[submodule "DVD-Rental-Sample-Database"]
+	path = DVD-Rental-Sample-Database
+	url = git@github.com:rslakra/DVD-Rental-Sample-Database.git
 [submodule "Gradle"]
 	path = Gradle
 	url = git@github.com:rslakra/Gradle.git
